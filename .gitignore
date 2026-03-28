@@ -1,0 +1,16 @@
+# Security: Hide environment variables
+.env
+.env.local
+
+# Dependency folders (too big to upload)
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build folders
+dist/
+build/
+
+# System and logs
+.DS_Store
+npm-debug.log*
